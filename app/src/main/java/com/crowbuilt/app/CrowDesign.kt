@@ -191,12 +191,13 @@ object CrowDesign {
     fun primary(): GradientDrawable = GradientDrawable().apply {
         setColor(accent); cornerRadius = radius
     }
+    fun ghost(): GradientDrawable = GradientDrawable().apply {
+        setColor(Color.TRANSPARENT)
+        setStroke(2, dim)
+        cornerRadius = radius
+    }
     fun input(): GradientDrawable = GradientDrawable().apply {
         setColor(surfaceHigh); cornerRadius = radius
-        setStroke(1, Color.rgb(70, 38, 48))
-    }
-    fun ghost(): GradientDrawable = GradientDrawable().apply {
-        setColor(Color.TRANSPARENT); cornerRadius = radius
         setStroke(1, Color.rgb(70, 38, 48))
     }
 }
